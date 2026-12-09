@@ -1,0 +1,2481 @@
+{
+  "root": {
+    "parent": "none",
+    "resource": "root.glb",
+    "template": "T_root_B.glb",
+    "SSP-IS-FAIR-2024-M2": {
+      "resource": "SSP-IS-FAIR-2024-M2.glb",
+      "resource_type": "door"
+    },
+    "SSP-IS-FAIR-2024-M4": {
+      "resource": "SSP-IS-FAIR-2024-M4.glb",
+      "resource_type": "door"
+    },
+    "SSP-IS-FAIR-2025-M2": {
+      "resource": "SSP-IS-FAIR-2025-M2.glb",
+      "resource_type": "door"
+    },
+    "SSP-IS-FAIR-2026-M2": {
+      "resource": "SSP-IS-FAIR-2026-M2.glb",
+      "resource_type": "door"
+    },
+    "SSP-IS-FAIR-2026-M5": {
+      "resource": "SSP-IS-FAIR-2026-M5.glb",
+      "resource_type": "door"
+    }
+  },
+  "SSP-IS-FAIR-2024-M2": {
+    "parent": "root",
+    "resource": "SSP-IS-FAIR-2024-M2.glb",
+    "template": "T_small_B.glb",
+    "M2-1": {
+      "resource": "/SSP-IS-FAIR-2024-M2/M2-1.png",
+      "resource_type": "image",
+      "width": "98.18",
+      "height": "120.00",
+      "location": "[14.922,7.759,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "M2-1"
+    },
+    "M2-10": {
+      "resource": "/SSP-IS-FAIR-2024-M2/M2-10.jpg",
+      "resource_type": "image",
+      "width": "84.83",
+      "height": "120.00",
+      "location": "[-14.929,-7.867,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "M2-10"
+    },
+    "M2-11": {
+      "resource": "/SSP-IS-FAIR-2024-M2/M2-11.jpg",
+      "resource_type": "image",
+      "width": "98.16",
+      "height": "120.00",
+      "location": "[5.509,14.922,2.000]",
+      "vector": "[0.0,-1.0]",
+      "metadata": "M2-11"
+    },
+    "M2-12": {
+      "resource": "/SSP-IS-FAIR-2024-M2/M2-12.jpg",
+      "resource_type": "image",
+      "width": "90.00",
+      "height": "120.00",
+      "location": "[-10.617,14.912,2.000]",
+      "vector": "[0.0,-1.0]",
+      "metadata": "M2-12"
+    },
+    "M2-13": {
+      "resource": "/SSP-IS-FAIR-2024-M2/M2-13.jpg",
+      "resource_type": "image",
+      "width": "84.83",
+      "height": "120.00",
+      "location": "[10.560,-14.926,2.000]",
+      "vector": "[0.0,1.0]",
+      "metadata": "M2-13"
+    },
+    "M2-2": {
+      "resource": "/SSP-IS-FAIR-2024-M2/M2-2.jpg",
+      "resource_type": "image",
+      "width": "98.18",
+      "height": "120.00",
+      "location": "[-8.078,-14.926,2.000]",
+      "vector": "[0.0,1.0]",
+      "metadata": "M2-2"
+    },
+    "M2-3": {
+      "resource": "/SSP-IS-FAIR-2024-M2/M2-3.jpg",
+      "resource_type": "image",
+      "width": "98.18",
+      "height": "120.00",
+      "location": "[14.922,-0.015,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "M2-3"
+    },
+    "M2-4": {
+      "resource": "/SSP-IS-FAIR-2024-M2/M2-4.jpg",
+      "resource_type": "image",
+      "width": "98.18",
+      "height": "120.00",
+      "location": "[-14.929,-0.162,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "M2-4"
+    },
+    "M2-5": {
+      "resource": "/SSP-IS-FAIR-2024-M2/M2-5.jpg",
+      "resource_type": "image",
+      "width": "98.20",
+      "height": "120.00",
+      "location": "[14.922,-7.790,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "M2-5"
+    },
+    "M2-6": {
+      "resource": "/SSP-IS-FAIR-2024-M2/M2-6.jpg",
+      "resource_type": "image",
+      "width": "98.10",
+      "height": "120.00",
+      "location": "[-14.929,7.681,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "M2-6"
+    },
+    "M2-7": {
+      "resource": "/SSP-IS-FAIR-2024-M2/M2-7.jpg",
+      "resource_type": "image",
+      "width": "98.37",
+      "height": "120.00",
+      "location": "[10.531,14.922,2.000]",
+      "vector": "[0.0,-1.0]",
+      "metadata": "M2-7"
+    },
+    "M2-8": {
+      "resource": "/SSP-IS-FAIR-2024-M2/M2-8.jpg",
+      "resource_type": "image",
+      "width": "98.19",
+      "height": "120.00",
+      "location": "[-5.624,14.912,2.000]",
+      "vector": "[0.0,-1.0]",
+      "metadata": "M2-8"
+    },
+    "M2-9": {
+      "resource": "/SSP-IS-FAIR-2024-M2/M2-9.jpg",
+      "resource_type": "image",
+      "width": "95.54",
+      "height": "120.00",
+      "location": "[5.594,-14.926,2.000]",
+      "vector": "[0.0,1.0]",
+      "metadata": "M2-9"
+    },
+    "root": {
+      "resource": "root.glb",
+      "resource_type": "door"
+    }
+  },
+  "SSP-IS-FAIR-2024-M4": {
+    "parent": "root",
+    "resource": "SSP-IS-FAIR-2024-M4.glb",
+    "template": "T_small_B.glb",
+    "M4-1": {
+      "resource": "/SSP-IS-FAIR-2024-M4/M4-1.jpg",
+      "resource_type": "image",
+      "width": "98.18",
+      "height": "120.00",
+      "location": "[14.922,7.759,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "M4-1"
+    },
+    "M4-11": {
+      "resource": "/SSP-IS-FAIR-2024-M4/M4-11.jpg",
+      "resource_type": "image",
+      "width": "84.83",
+      "height": "120.00",
+      "location": "[-14.929,-7.867,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "M4-11"
+    },
+    "M4-12": {
+      "resource": "/SSP-IS-FAIR-2024-M4/M4-12.jpg",
+      "resource_type": "image",
+      "width": "98.18",
+      "height": "120.00",
+      "location": "[5.603,14.922,2.000]",
+      "vector": "[0.0,-1.0]",
+      "metadata": "M4-12"
+    },
+    "M4-13": {
+      "resource": "/SSP-IS-FAIR-2024-M4/M4-13.jpg",
+      "resource_type": "image",
+      "width": "98.18",
+      "height": "120.00",
+      "location": "[-10.589,14.912,2.000]",
+      "vector": "[0.0,-1.0]",
+      "metadata": "M4-13"
+    },
+    "M4-2": {
+      "resource": "/SSP-IS-FAIR-2024-M4/M4-2.jpg",
+      "resource_type": "image",
+      "width": "89.60",
+      "height": "120.00",
+      "location": "[8.021,-14.926,2.000]",
+      "vector": "[0.0,1.0]",
+      "metadata": "M4-2"
+    },
+    "M4-3": {
+      "resource": "/SSP-IS-FAIR-2024-M4/M4-3.JPG",
+      "resource_type": "image",
+      "width": "84.91",
+      "height": "120.00",
+      "location": "[-8.078,-14.926,2.000]",
+      "vector": "[0.0,1.0]",
+      "metadata": "M4-3"
+    },
+    "M4-4": {
+      "resource": "/SSP-IS-FAIR-2024-M4/M4-4.jpg",
+      "resource_type": "image",
+      "width": "98.18",
+      "height": "120.00",
+      "location": "[14.922,-0.015,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "M4-4"
+    },
+    "M4-5": {
+      "resource": "/SSP-IS-FAIR-2024-M4/M4-5.jpg",
+      "resource_type": "image",
+      "width": "98.25",
+      "height": "120.00",
+      "location": "[-14.929,-0.162,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "M4-5"
+    },
+    "M4-6": {
+      "resource": "/SSP-IS-FAIR-2024-M4/M4-6.jpg",
+      "resource_type": "image",
+      "width": "98.20",
+      "height": "120.00",
+      "location": "[14.922,-7.790,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "M4-6"
+    },
+    "M4-7": {
+      "resource": "/SSP-IS-FAIR-2024-M4/M4-7.jpg",
+      "resource_type": "image",
+      "width": "98.18",
+      "height": "120.00",
+      "location": "[-14.929,7.681,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "M4-7"
+    },
+    "M4-8": {
+      "resource": "/SSP-IS-FAIR-2024-M4/M4-8.jpg",
+      "resource_type": "image",
+      "width": "84.83",
+      "height": "120.00",
+      "location": "[10.578,14.922,2.000]",
+      "vector": "[0.0,-1.0]",
+      "metadata": "M4-8"
+    },
+    "M4-9": {
+      "resource": "/SSP-IS-FAIR-2024-M4/M4-9.jpg",
+      "resource_type": "image",
+      "width": "98.19",
+      "height": "120.00",
+      "location": "[-5.568,14.912,2.000]",
+      "vector": "[0.0,-1.0]",
+      "metadata": "M4-9"
+    },
+    "root": {
+      "resource": "root.glb",
+      "resource_type": "door"
+    }
+  },
+  "SSP-IS-FAIR-2025-M2": {
+    "parent": "root",
+    "resource": "SSP-IS-FAIR-2025-M2.glb",
+    "template": "T_small_B.glb",
+    "M2-1": {
+      "resource": "/SSP-IS-FAIR-2025-M2/M2-1.jpg",
+      "resource_type": "image",
+      "width": "98.19",
+      "height": "120.00",
+      "location": "[14.922,7.810,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "M2-1"
+    },
+    "M2-10": {
+      "resource": "/SSP-IS-FAIR-2025-M2/M2-10.jpg",
+      "resource_type": "image",
+      "width": "98.37",
+      "height": "120.00",
+      "location": "[-14.929,-7.796,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "M2-10"
+    },
+    "M2-11": {
+      "resource": "/SSP-IS-FAIR-2025-M2/M2-11.jpeg",
+      "resource_type": "image",
+      "width": "98.18",
+      "height": "120.00",
+      "location": "[5.603,14.922,2.000]",
+      "vector": "[0.0,-1.0]",
+      "metadata": "M2-11"
+    },
+    "M2-12": {
+      "resource": "/SSP-IS-FAIR-2025-M2/M2-12.jpg",
+      "resource_type": "image",
+      "width": "98.10",
+      "height": "120.00",
+      "location": "[-10.496,14.912,2.000]",
+      "vector": "[0.0,-1.0]",
+      "metadata": "M2-12"
+    },
+    "M2-13": {
+      "resource": "/SSP-IS-FAIR-2025-M2/M2-13.jpg",
+      "resource_type": "image",
+      "width": "98.18",
+      "height": "120.00",
+      "location": "[10.532,-14.926,2.000]",
+      "vector": "[0.0,1.0]",
+      "metadata": "M2-13"
+    },
+    "M2-2": {
+      "resource": "/SSP-IS-FAIR-2025-M2/M2-2.jpg",
+      "resource_type": "image",
+      "width": "98.19",
+      "height": "120.00",
+      "location": "[-8.078,-14.926,2.000]",
+      "vector": "[0.0,1.0]",
+      "metadata": "M2-2"
+    },
+    "M2-3": {
+      "resource": "/SSP-IS-FAIR-2025-M2/M2-3.jpg",
+      "resource_type": "image",
+      "width": "108.01",
+      "height": "120.00",
+      "location": "[14.922,-0.016,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "M2-3"
+    },
+    "M2-4": {
+      "resource": "/SSP-IS-FAIR-2025-M2/M2-4.jpg",
+      "resource_type": "image",
+      "width": "98.18",
+      "height": "120.00",
+      "location": "[-14.929,-0.021,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "M2-4"
+    },
+    "M2-5": {
+      "resource": "/SSP-IS-FAIR-2025-M2/M2-5.jpg",
+      "resource_type": "image",
+      "width": "98.19",
+      "height": "120.00",
+      "location": "[14.922,-7.841,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "M2-5"
+    },
+    "M2-6": {
+      "resource": "/SSP-IS-FAIR-2025-M2/M2-6.jpg",
+      "resource_type": "image",
+      "width": "98.18",
+      "height": "120.00",
+      "location": "[-14.929,7.752,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "M2-6"
+    },
+    "M2-7": {
+      "resource": "/SSP-IS-FAIR-2025-M2/M2-7.jpg",
+      "resource_type": "image",
+      "width": "84.84",
+      "height": "120.00",
+      "location": "[10.578,14.922,2.000]",
+      "vector": "[0.0,-1.0]",
+      "metadata": "M2-7"
+    },
+    "M2-8": {
+      "resource": "/SSP-IS-FAIR-2025-M2/M2-8.jpg",
+      "resource_type": "image",
+      "width": "84.83",
+      "height": "120.00",
+      "location": "[-5.522,14.912,2.000]",
+      "vector": "[0.0,-1.0]",
+      "metadata": "M2-8"
+    },
+    "M2-9": {
+      "resource": "/SSP-IS-FAIR-2025-M2/M2-9.jpg",
+      "resource_type": "image",
+      "width": "98.18",
+      "height": "120.00",
+      "location": "[5.510,-14.926,2.000]",
+      "vector": "[0.0,1.0]",
+      "metadata": "M2-9"
+    },
+    "root": {
+      "resource": "root.glb",
+      "resource_type": "door"
+    }
+  },
+  "SSP-IS-FAIR-2026-M2": {
+    "parent": "root",
+    "resource": "SSP-IS-FAIR-2026-M2.glb",
+    "template": "T_pannels_B.glb",
+    "M2-1-1": {
+      "resource": "/SSP-IS-FAIR-2026-M2/M2-1-1.jpg",
+      "resource_type": "image",
+      "width": "98.18",
+      "height": "120.00",
+      "location": "[14.954,27.162,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "M2-1-1"
+    },
+    "M2-1-10": {
+      "resource": "/SSP-IS-FAIR-2026-M2/M2-1-10.png",
+      "resource_type": "image",
+      "width": "98.18",
+      "height": "120.00",
+      "location": "[6.320,-20.140,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "M2-1-10"
+    },
+    "M2-1-2": {
+      "resource": "/SSP-IS-FAIR-2026-M2/M2-1-2.jpg",
+      "resource_type": "image",
+      "width": "84.83",
+      "height": "120.00",
+      "location": "[6.320,9.578,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "M2-1-2"
+    },
+    "M2-1-3": {
+      "resource": "/SSP-IS-FAIR-2026-M2/M2-1-3.jpg",
+      "resource_type": "image",
+      "width": "84.83",
+      "height": "120.00",
+      "location": "[-5.669,-20.277,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "M2-1-3"
+    },
+    "M2-1-4": {
+      "resource": "/SSP-IS-FAIR-2026-M2/M2-1-4.png",
+      "resource_type": "image",
+      "width": "98.18",
+      "height": "120.00",
+      "location": "[-5.662,9.599,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "M2-1-4"
+    },
+    "M2-1-5": {
+      "resource": "/SSP-IS-FAIR-2026-M2/M2-1-5.png",
+      "resource_type": "image",
+      "width": "98.18",
+      "height": "120.00",
+      "location": "[-14.966,-27.173,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "M2-1-5"
+    },
+    "M2-1-6": {
+      "resource": "/SSP-IS-FAIR-2026-M2/M2-1-6.png",
+      "resource_type": "image",
+      "width": "98.18",
+      "height": "120.00",
+      "location": "[5.667,-9.542,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "M2-1-6"
+    },
+    "M2-1-7": {
+      "resource": "/SSP-IS-FAIR-2026-M2/M2-1-7.png",
+      "resource_type": "image",
+      "width": "98.18",
+      "height": "120.00",
+      "location": "[5.667,20.425,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "M2-1-7"
+    },
+    "M2-1-8": {
+      "resource": "/SSP-IS-FAIR-2026-M2/M2-1-8.jpg",
+      "resource_type": "image",
+      "width": "83.10",
+      "height": "120.00",
+      "location": "[-6.342,-9.437,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "M2-1-8"
+    },
+    "M2-1-9": {
+      "resource": "/SSP-IS-FAIR-2026-M2/M2-1-9.png",
+      "resource_type": "image",
+      "width": "98.18",
+      "height": "120.00",
+      "location": "[-6.341,20.652,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "M2-1-9"
+    },
+    "M2-10-1": {
+      "resource": "/SSP-IS-FAIR-2026-M2/M2-10-1.png",
+      "resource_type": "image",
+      "width": "84.90",
+      "height": "120.00",
+      "location": "[-2.627,-29.923,2.000]",
+      "vector": "[0.0,1.0]",
+      "metadata": "M2-10-1"
+    },
+    "M2-11-1": {
+      "resource": "/SSP-IS-FAIR-2026-M2/M2-11-1.jpg",
+      "resource_type": "image",
+      "width": "84.84",
+      "height": "120.00",
+      "location": "[12.582,-29.923,2.000]",
+      "vector": "[0.0,1.0]",
+      "metadata": "M2-11-1"
+    },
+    "M2-11-10": {
+      "resource": "/SSP-IS-FAIR-2026-M2/M2-11-10.png",
+      "resource_type": "image",
+      "width": "84.83",
+      "height": "120.00",
+      "location": "[3.387,29.926,2.000]",
+      "vector": "[-0.0,-1.0]",
+      "metadata": "M2-11-10"
+    },
+    "M2-11-2": {
+      "resource": "/SSP-IS-FAIR-2026-M2/M2-11-2.jpg",
+      "resource_type": "image",
+      "width": "98.18",
+      "height": "120.00",
+      "location": "[-12.263,29.926,2.000]",
+      "vector": "[-0.0,-1.0]",
+      "metadata": "M2-11-2"
+    },
+    "M2-11-3": {
+      "resource": "/SSP-IS-FAIR-2026-M2/M2-11-3.jpg",
+      "resource_type": "image",
+      "width": "98.18",
+      "height": "120.00",
+      "location": "[-14.966,-23.802,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "M2-11-3"
+    },
+    "M2-11-4": {
+      "resource": "/SSP-IS-FAIR-2026-M2/M2-11-4.jpg",
+      "resource_type": "image",
+      "width": "98.18",
+      "height": "120.00",
+      "location": "[14.954,23.782,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "M2-11-4"
+    },
+    "M2-11-5": {
+      "resource": "/SSP-IS-FAIR-2026-M2/M2-11-5.JPG",
+      "resource_type": "image",
+      "width": "84.90",
+      "height": "120.00",
+      "location": "[-14.966,-20.570,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "M2-11-5"
+    },
+    "M2-11-6": {
+      "resource": "/SSP-IS-FAIR-2026-M2/M2-11-6.jpg",
+      "resource_type": "image",
+      "width": "84.83",
+      "height": "120.00",
+      "location": "[14.954,20.540,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "M2-11-6"
+    },
+    "M2-11-7": {
+      "resource": "/SSP-IS-FAIR-2026-M2/M2-11-7.jpg",
+      "resource_type": "image",
+      "width": "84.90",
+      "height": "120.00",
+      "location": "[-14.966,-17.476,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "M2-11-7"
+    },
+    "M2-11-8": {
+      "resource": "/SSP-IS-FAIR-2026-M2/M2-11-8.jpg",
+      "resource_type": "image",
+      "width": "84.90",
+      "height": "120.00",
+      "location": "[14.954,17.437,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "M2-11-8"
+    },
+    "M2-11-9": {
+      "resource": "/SSP-IS-FAIR-2026-M2/M2-11-9.jpg",
+      "resource_type": "image",
+      "width": "85.13",
+      "height": "120.00",
+      "location": "[-14.966,-14.380,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "M2-11-9"
+    },
+    "M2-12-1": {
+      "resource": "/SSP-IS-FAIR-2026-M2/M2-12-1.jpg",
+      "resource_type": "image",
+      "width": "84.89",
+      "height": "120.00",
+      "location": "[14.954,14.333,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "M2-12-1"
+    },
+    "M2-12-10": {
+      "resource": "/SSP-IS-FAIR-2026-M2/M2-12-10.jpg",
+      "resource_type": "image",
+      "width": "84.84",
+      "height": "120.00",
+      "location": "[6.320,-17.421,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "M2-12-10"
+    },
+    "M2-12-2": {
+      "resource": "/SSP-IS-FAIR-2026-M2/M2-12-2.jpg",
+      "resource_type": "image",
+      "width": "83.72",
+      "height": "120.00",
+      "location": "[6.320,12.150,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "M2-12-2"
+    },
+    "M2-12-3": {
+      "resource": "/SSP-IS-FAIR-2026-M2/M2-12-3.jpg",
+      "resource_type": "image",
+      "width": "84.89",
+      "height": "120.00",
+      "location": "[-5.669,-17.695,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "M2-12-3"
+    },
+    "M2-12-4": {
+      "resource": "/SSP-IS-FAIR-2026-M2/M2-12-4.jpg",
+      "resource_type": "image",
+      "width": "84.84",
+      "height": "120.00",
+      "location": "[-5.662,12.305,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "M2-12-4"
+    },
+    "M2-12-5": {
+      "resource": "/SSP-IS-FAIR-2026-M2/M2-12-5.jpg",
+      "resource_type": "image",
+      "width": "84.89",
+      "height": "120.00",
+      "location": "[5.667,-12.262,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "M2-12-5"
+    },
+    "M2-12-6": {
+      "resource": "/SSP-IS-FAIR-2026-M2/M2-12-6.jpg",
+      "resource_type": "image",
+      "width": "84.89",
+      "height": "120.00",
+      "location": "[5.667,17.718,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "M2-12-6"
+    },
+    "M2-12-7": {
+      "resource": "/SSP-IS-FAIR-2026-M2/M2-12-7.jpg",
+      "resource_type": "image",
+      "width": "84.84",
+      "height": "120.00",
+      "location": "[-6.342,-12.052,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "M2-12-7"
+    },
+    "M2-12-8": {
+      "resource": "/SSP-IS-FAIR-2026-M2/M2-12-8.jpg",
+      "resource_type": "image",
+      "width": "84.89",
+      "height": "120.00",
+      "location": "[-6.341,17.946,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "M2-12-8"
+    },
+    "M2-12-9": {
+      "resource": "/SSP-IS-FAIR-2026-M2/M2-12-9.jpg",
+      "resource_type": "image",
+      "width": "84.84",
+      "height": "120.00",
+      "location": "[-5.195,-29.923,2.000]",
+      "vector": "[0.0,1.0]",
+      "metadata": "M2-12-9"
+    },
+    "M2-13-1": {
+      "resource": "/SSP-IS-FAIR-2026-M2/M2-13-1.jpg",
+      "resource_type": "image",
+      "width": "84.89",
+      "height": "120.00",
+      "location": "[9.659,-29.923,2.000]",
+      "vector": "[0.0,1.0]",
+      "metadata": "M2-13-1"
+    },
+    "M2-13-10": {
+      "resource": "/SSP-IS-FAIR-2026-M2/M2-13-10.jpg",
+      "resource_type": "image",
+      "width": "84.84",
+      "height": "120.00",
+      "location": "[6.244,29.926,2.000]",
+      "vector": "[-0.0,-1.0]",
+      "metadata": "M2-13-10"
+    },
+    "M2-13-11": {
+      "resource": "/SSP-IS-FAIR-2026-M2/M2-13-11.jpg",
+      "resource_type": "image",
+      "width": "84.83",
+      "height": "120.00",
+      "location": "[-9.275,29.926,2.000]",
+      "vector": "[-0.0,-1.0]",
+      "metadata": "M2-13-11"
+    },
+    "M2-13-2": {
+      "resource": "/SSP-IS-FAIR-2026-M2/M2-13-2.jpg",
+      "resource_type": "image",
+      "width": "98.19",
+      "height": "120.00",
+      "location": "[-14.966,-11.146,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "M2-13-2"
+    },
+    "M2-13-3": {
+      "resource": "/SSP-IS-FAIR-2026-M2/M2-13-3.jpg",
+      "resource_type": "image",
+      "width": "84.89",
+      "height": "120.00",
+      "location": "[14.954,11.229,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "M2-13-3"
+    },
+    "M2-13-4": {
+      "resource": "/SSP-IS-FAIR-2026-M2/M2-13-4.jpg",
+      "resource_type": "image",
+      "width": "98.18",
+      "height": "120.00",
+      "location": "[-14.966,-7.775,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "M2-13-4"
+    },
+    "M2-13-5": {
+      "resource": "/SSP-IS-FAIR-2026-M2/M2-13-5.jpg",
+      "resource_type": "image",
+      "width": "98.18",
+      "height": "120.00",
+      "location": "[14.954,7.986,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "M2-13-5"
+    },
+    "M2-13-6": {
+      "resource": "/SSP-IS-FAIR-2026-M2/M2-13-6.jpg",
+      "resource_type": "image",
+      "width": "98.19",
+      "height": "120.00",
+      "location": "[-14.966,-4.405,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "M2-13-6"
+    },
+    "M2-13-7": {
+      "resource": "/SSP-IS-FAIR-2026-M2/M2-13-7.jpg",
+      "resource_type": "image",
+      "width": "85.19",
+      "height": "120.00",
+      "location": "[14.954,4.741,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "M2-13-7"
+    },
+    "M2-13-8": {
+      "resource": "/SSP-IS-FAIR-2026-M2/M2-13-8.jpg",
+      "resource_type": "image",
+      "width": "98.18",
+      "height": "120.00",
+      "location": "[-14.966,-1.034,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "M2-13-8"
+    },
+    "M2-13-9": {
+      "resource": "/SSP-IS-FAIR-2026-M2/M2-13-9.jpg",
+      "resource_type": "image",
+      "width": "98.19",
+      "height": "120.00",
+      "location": "[14.954,1.495,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "M2-13-9"
+    },
+    "M2-2-1": {
+      "resource": "/SSP-IS-FAIR-2026-M2/M2-2-1.jpg",
+      "resource_type": "image",
+      "width": "84.83",
+      "height": "120.00",
+      "location": "[6.320,-14.841,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "M2-2-1"
+    },
+    "M2-2-10": {
+      "resource": "/SSP-IS-FAIR-2026-M2/M2-2-10.jpg",
+      "resource_type": "image",
+      "width": "98.18",
+      "height": "120.00",
+      "location": "[6.320,14.861,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "M2-2-10"
+    },
+    "M2-2-11": {
+      "resource": "/SSP-IS-FAIR-2026-M2/M2-2-11.jpg",
+      "resource_type": "image",
+      "width": "98.18",
+      "height": "120.00",
+      "location": "[-5.669,-14.974,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "M2-2-11"
+    },
+    "M2-2-12": {
+      "resource": "/SSP-IS-FAIR-2026-M2/M2-2-12.jpg",
+      "resource_type": "image",
+      "width": "98.18",
+      "height": "120.00",
+      "location": "[-5.662,15.012,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "M2-2-12"
+    },
+    "M2-2-2": {
+      "resource": "/SSP-IS-FAIR-2026-M2/M2-2-2.jpg",
+      "resource_type": "image",
+      "width": "84.83",
+      "height": "120.00",
+      "location": "[5.667,-14.842,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "M2-2-2"
+    },
+    "M2-2-3": {
+      "resource": "/SSP-IS-FAIR-2026-M2/M2-2-3.jpg",
+      "resource_type": "image",
+      "width": "98.18",
+      "height": "120.00",
+      "location": "[5.667,15.011,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "M2-2-3"
+    },
+    "M2-2-4": {
+      "resource": "/SSP-IS-FAIR-2026-M2/M2-2-4.png",
+      "resource_type": "image",
+      "width": "98.18",
+      "height": "120.00",
+      "location": "[-6.342,-14.823,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "M2-2-4"
+    },
+    "M2-2-5": {
+      "resource": "/SSP-IS-FAIR-2026-M2/M2-2-5.jpg",
+      "resource_type": "image",
+      "width": "98.18",
+      "height": "120.00",
+      "location": "[-6.341,15.239,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "M2-2-5"
+    },
+    "M2-2-6": {
+      "resource": "/SSP-IS-FAIR-2026-M2/M2-2-6.png",
+      "resource_type": "image",
+      "width": "98.18",
+      "height": "120.00",
+      "location": "[-7.901,-29.923,2.000]",
+      "vector": "[0.0,1.0]",
+      "metadata": "M2-2-6"
+    },
+    "M2-2-7": {
+      "resource": "/SSP-IS-FAIR-2026-M2/M2-2-7.JPG",
+      "resource_type": "image",
+      "width": "98.12",
+      "height": "120.00",
+      "location": "[6.597,-29.923,2.000]",
+      "vector": "[0.0,1.0]",
+      "metadata": "M2-2-7"
+    },
+    "M2-2-8": {
+      "resource": "/SSP-IS-FAIR-2026-M2/M2-2-8.jpg",
+      "resource_type": "image",
+      "width": "98.18",
+      "height": "120.00",
+      "location": "[-14.966,2.336,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "M2-2-8"
+    },
+    "M2-2-9": {
+      "resource": "/SSP-IS-FAIR-2026-M2/M2-2-9.jpg",
+      "resource_type": "image",
+      "width": "98.18",
+      "height": "120.00",
+      "location": "[14.954,-1.886,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "M2-2-9"
+    },
+    "M2-3-1": {
+      "resource": "/SSP-IS-FAIR-2026-M2/M2-3-1.png",
+      "resource_type": "image",
+      "width": "98.18",
+      "height": "120.00",
+      "location": "[9.241,29.926,2.000]",
+      "vector": "[-0.0,-1.0]",
+      "metadata": "M2-3-1"
+    },
+    "M2-3-10": {
+      "resource": "/SSP-IS-FAIR-2026-M2/M2-3-10.png",
+      "resource_type": "image",
+      "width": "98.18",
+      "height": "120.00",
+      "location": "[-6.288,29.926,2.000]",
+      "vector": "[-0.0,-1.0]",
+      "metadata": "M2-3-10"
+    },
+    "M2-3-11": {
+      "resource": "/SSP-IS-FAIR-2026-M2/M2-3-11.png",
+      "resource_type": "image",
+      "width": "98.18",
+      "height": "120.00",
+      "location": "[-14.966,5.707,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "M2-3-11"
+    },
+    "M2-3-12": {
+      "resource": "/SSP-IS-FAIR-2026-M2/M2-3-12.png",
+      "resource_type": "image",
+      "width": "98.18",
+      "height": "120.00",
+      "location": "[14.954,-5.266,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "M2-3-12"
+    },
+    "M2-3-13": {
+      "resource": "/SSP-IS-FAIR-2026-M2/M2-3-13.jpg",
+      "resource_type": "image",
+      "width": "98.18",
+      "height": "120.00",
+      "location": "[-14.966,9.077,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "M2-3-13"
+    },
+    "M2-3-14": {
+      "resource": "/SSP-IS-FAIR-2026-M2/M2-3-14.png",
+      "resource_type": "image",
+      "width": "97.13",
+      "height": "120.00",
+      "location": "[14.954,-8.636,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "M2-3-14"
+    },
+    "M2-3-2": {
+      "resource": "/SSP-IS-FAIR-2026-M2/M2-3-2.PNG",
+      "resource_type": "image",
+      "width": "98.18",
+      "height": "120.00",
+      "location": "[-14.966,12.447,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "M2-3-2"
+    },
+    "M2-3-3": {
+      "resource": "/SSP-IS-FAIR-2026-M2/M2-3-3.png",
+      "resource_type": "image",
+      "width": "98.18",
+      "height": "120.00",
+      "location": "[14.954,-12.006,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "M2-3-3"
+    },
+    "M2-3-4": {
+      "resource": "/SSP-IS-FAIR-2026-M2/M2-3-4.png",
+      "resource_type": "image",
+      "width": "98.18",
+      "height": "120.00",
+      "location": "[6.320,-12.123,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "M2-3-4"
+    },
+    "M2-3-5": {
+      "resource": "/SSP-IS-FAIR-2026-M2/M2-3-5.png",
+      "resource_type": "image",
+      "width": "98.18",
+      "height": "120.00",
+      "location": "[6.320,17.723,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "M2-3-5"
+    },
+    "M2-3-6": {
+      "resource": "/SSP-IS-FAIR-2026-M2/M2-3-6.jpg",
+      "resource_type": "image",
+      "width": "97.69",
+      "height": "120.00",
+      "location": "[-5.669,-12.120,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "M2-3-6"
+    },
+    "M2-3-7": {
+      "resource": "/SSP-IS-FAIR-2026-M2/M2-3-7.png",
+      "resource_type": "image",
+      "width": "98.18",
+      "height": "120.00",
+      "location": "[-5.662,17.857,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "M2-3-7"
+    },
+    "M2-3-8": {
+      "resource": "/SSP-IS-FAIR-2026-M2/M2-3-8.jpg",
+      "resource_type": "image",
+      "width": "98.18",
+      "height": "120.00",
+      "location": "[5.667,-17.561,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "M2-3-8"
+    },
+    "M2-3-9": {
+      "resource": "/SSP-IS-FAIR-2026-M2/M2-3-9.png",
+      "resource_type": "image",
+      "width": "98.18",
+      "height": "120.00",
+      "location": "[5.667,12.166,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "M2-3-9"
+    },
+    "M2-5-1": {
+      "resource": "/SSP-IS-FAIR-2026-M2/M2-5-1.jpg",
+      "resource_type": "image",
+      "width": "84.84",
+      "height": "120.00",
+      "location": "[-6.342,-17.594,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "M2-5-1"
+    },
+    "M2-5-2": {
+      "resource": "/SSP-IS-FAIR-2026-M2/M2-5-2.png",
+      "resource_type": "image",
+      "width": "120.00",
+      "height": "67.50",
+      "location": "[-6.341,12.166,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "M2-5-2"
+    },
+    "M2-5-3": {
+      "resource": "/SSP-IS-FAIR-2026-M2/M2-5-3.jpg",
+      "resource_type": "image",
+      "width": "84.84",
+      "height": "120.00",
+      "location": "[-14.966,15.679,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "M2-5-3"
+    },
+    "M2-5-4": {
+      "resource": "/SSP-IS-FAIR-2026-M2/M2-5-4.png",
+      "resource_type": "image",
+      "width": "84.90",
+      "height": "120.00",
+      "location": "[14.954,-15.248,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "M2-5-4"
+    },
+    "M2-8-1": {
+      "resource": "/SSP-IS-FAIR-2026-M2/M2-8-1.JPG",
+      "resource_type": "image",
+      "width": "84.84",
+      "height": "120.00",
+      "location": "[-10.608,-29.923,2.000]",
+      "vector": "[0.0,1.0]",
+      "metadata": "M2-8-1"
+    },
+    "M2-8-2": {
+      "resource": "/SSP-IS-FAIR-2026-M2/M2-8-2.JPG",
+      "resource_type": "image",
+      "width": "84.89",
+      "height": "120.00",
+      "location": "[3.536,-29.923,2.000]",
+      "vector": "[0.0,1.0]",
+      "metadata": "M2-8-2"
+    },
+    "M2-8-3": {
+      "resource": "/SSP-IS-FAIR-2026-M2/M2-8-3.JPG",
+      "resource_type": "image",
+      "width": "96.00",
+      "height": "120.00",
+      "location": "[12.354,29.926,2.000]",
+      "vector": "[-0.0,-1.0]",
+      "metadata": "M2-8-3"
+    },
+    "M2-8-4": {
+      "resource": "/SSP-IS-FAIR-2026-M2/M2-8-4.JPG",
+      "resource_type": "image",
+      "width": "84.89",
+      "height": "120.00",
+      "location": "[-3.300,29.926,2.000]",
+      "vector": "[-0.0,-1.0]",
+      "metadata": "M2-8-4"
+    },
+    "M2-8-5": {
+      "resource": "/SSP-IS-FAIR-2026-M2/M2-8-5.JPG",
+      "resource_type": "image",
+      "width": "67.50",
+      "height": "120.00",
+      "location": "[-14.966,18.591,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "M2-8-5"
+    },
+    "M2-8-6": {
+      "resource": "/SSP-IS-FAIR-2026-M2/M2-8-6.JPG",
+      "resource_type": "image",
+      "width": "84.89",
+      "height": "120.00",
+      "location": "[14.954,-18.352,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "M2-8-6"
+    },
+    "M2-8-7": {
+      "resource": "/SSP-IS-FAIR-2026-M2/M2-8-7.JPG",
+      "resource_type": "image",
+      "width": "66.74",
+      "height": "120.00",
+      "location": "[-14.966,21.314,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "M2-8-7"
+    },
+    "M2-8-8": {
+      "resource": "/SSP-IS-FAIR-2026-M2/M2-8-8.JPG",
+      "resource_type": "image",
+      "width": "67.50",
+      "height": "120.00",
+      "location": "[14.954,-21.275,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "M2-8-8"
+    },
+    "M2-8-9": {
+      "resource": "/SSP-IS-FAIR-2026-M2/M2-8-9.JPG",
+      "resource_type": "image",
+      "width": "84.89",
+      "height": "120.00",
+      "location": "[-14.966,24.219,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "M2-8-9"
+    },
+    "M2-9-1": {
+      "resource": "/SSP-IS-FAIR-2026-M2/M2-9-1.jpg",
+      "resource_type": "image",
+      "width": "84.84",
+      "height": "120.00",
+      "location": "[14.954,-24.197,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "M2-9-1"
+    },
+    "M2-9-10": {
+      "resource": "/SSP-IS-FAIR-2026-M2/M2-9-10.jpg",
+      "resource_type": "image",
+      "width": "84.89",
+      "height": "120.00",
+      "location": "[6.320,-9.404,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "M2-9-10"
+    },
+    "M2-9-11": {
+      "resource": "/SSP-IS-FAIR-2026-M2/M2-9-11.jpg",
+      "resource_type": "image",
+      "width": "84.84",
+      "height": "120.00",
+      "location": "[6.320,20.445,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "M2-9-11"
+    },
+    "M2-9-12": {
+      "resource": "/SSP-IS-FAIR-2026-M2/M2-9-12.png",
+      "resource_type": "image",
+      "width": "84.83",
+      "height": "120.00",
+      "location": "[-5.669,-9.405,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "M2-9-12"
+    },
+    "M2-9-2": {
+      "resource": "/SSP-IS-FAIR-2026-M2/M2-9-2.jpg",
+      "resource_type": "image",
+      "width": "84.84",
+      "height": "120.00",
+      "location": "[-5.662,20.564,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "M2-9-2"
+    },
+    "M2-9-3": {
+      "resource": "/SSP-IS-FAIR-2026-M2/M2-9-3.jpg",
+      "resource_type": "image",
+      "width": "84.76",
+      "height": "120.00",
+      "location": "[5.667,-20.279,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "M2-9-3"
+    },
+    "M2-9-4": {
+      "resource": "/SSP-IS-FAIR-2026-M2/M2-9-4.jpg",
+      "resource_type": "image",
+      "width": "84.84",
+      "height": "120.00",
+      "location": "[5.667,9.460,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "M2-9-4"
+    },
+    "M2-9-5": {
+      "resource": "/SSP-IS-FAIR-2026-M2/M2-9-5.jpg",
+      "resource_type": "image",
+      "width": "84.84",
+      "height": "120.00",
+      "location": "[-6.342,-20.226,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "M2-9-5"
+    },
+    "M2-9-6": {
+      "resource": "/SSP-IS-FAIR-2026-M2/M2-9-6.jpg",
+      "resource_type": "image",
+      "width": "84.84",
+      "height": "120.00",
+      "location": "[-6.341,9.232,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "M2-9-6"
+    },
+    "M2-9-7": {
+      "resource": "/SSP-IS-FAIR-2026-M2/M2-9-7.jpg",
+      "resource_type": "image",
+      "width": "84.84",
+      "height": "120.00",
+      "location": "[-14.966,27.312,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "M2-9-7"
+    },
+    "M2-9-8": {
+      "resource": "/SSP-IS-FAIR-2026-M2/M2-9-8.jpg",
+      "resource_type": "image",
+      "width": "84.89",
+      "height": "120.00",
+      "location": "[14.954,-27.301,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "M2-9-8"
+    },
+    "M2-9-9": {
+      "resource": "/SSP-IS-FAIR-2026-M2/M2-9-9.jpg",
+      "resource_type": "image",
+      "width": "84.89",
+      "height": "120.00",
+      "location": "[-13.176,-29.923,2.000]",
+      "vector": "[0.0,1.0]",
+      "metadata": "M2-9-9"
+    },
+    "root": {
+      "resource": "root.glb",
+      "resource_type": "door"
+    }
+  },
+  "SSP-IS-FAIR-2026-M5": {
+    "parent": "root",
+    "resource": "SSP-IS-FAIR-2026-M5.glb",
+    "template": "T_pannels_B.glb",
+    "BIO-M5-1-10": {
+      "resource": "/SSP-IS-FAIR-2026-M5/BIO-M5-1-10.jpg",
+      "resource_type": "image",
+      "width": "84.83",
+      "height": "120.00",
+      "location": "[14.954,27.809,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "BIO-M5-1-10"
+    },
+    "BIO-M5-1-11": {
+      "resource": "/SSP-IS-FAIR-2026-M5/BIO-M5-1-11.png",
+      "resource_type": "image",
+      "width": "98.18",
+      "height": "120.00",
+      "location": "[6.320,-20.094,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "BIO-M5-1-11"
+    },
+    "BIO-M5-1-13": {
+      "resource": "/SSP-IS-FAIR-2026-M5/BIO-M5-1-13.jpg",
+      "resource_type": "image",
+      "width": "98.18",
+      "height": "120.00",
+      "location": "[6.320,9.713,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "BIO-M5-1-13"
+    },
+    "BIO-M5-1-15": {
+      "resource": "/SSP-IS-FAIR-2026-M5/BIO-M5-1-15.jpg",
+      "resource_type": "image",
+      "width": "98.18",
+      "height": "120.00",
+      "location": "[-5.669,-20.094,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "BIO-M5-1-15"
+    },
+    "BIO-M5-1-2": {
+      "resource": "/SSP-IS-FAIR-2026-M5/BIO-M5-1-2.jpg",
+      "resource_type": "image",
+      "width": "84.83",
+      "height": "120.00",
+      "location": "[-5.662,9.621,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "BIO-M5-1-2"
+    },
+    "BIO-M5-1-27": {
+      "resource": "/SSP-IS-FAIR-2026-M5/BIO-M5-1-27.jpg",
+      "resource_type": "image",
+      "width": "98.18",
+      "height": "120.00",
+      "location": "[-14.966,-27.682,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "BIO-M5-1-27"
+    },
+    "BIO-M5-1-28": {
+      "resource": "/SSP-IS-FAIR-2026-M5/BIO-M5-1-28.jpg",
+      "resource_type": "image",
+      "width": "98.18",
+      "height": "120.00",
+      "location": "[5.667,-9.542,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "BIO-M5-1-28"
+    },
+    "BIO-M5-1-36": {
+      "resource": "/SSP-IS-FAIR-2026-M5/BIO-M5-1-36.jpg",
+      "resource_type": "image",
+      "width": "98.18",
+      "height": "120.00",
+      "location": "[5.667,20.424,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "BIO-M5-1-36"
+    },
+    "BIO-M5-1-5": {
+      "resource": "/SSP-IS-FAIR-2026-M5/BIO-M5-1-5.jpg",
+      "resource_type": "image",
+      "width": "98.18",
+      "height": "120.00",
+      "location": "[-6.342,-9.542,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "BIO-M5-1-5"
+    },
+    "BIO-M5-1-9": {
+      "resource": "/SSP-IS-FAIR-2026-M5/BIO-M5-1-9.png",
+      "resource_type": "image",
+      "width": "98.18",
+      "height": "120.00",
+      "location": "[-6.341,20.264,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "BIO-M5-1-9"
+    },
+    "BIO-M5-2-10": {
+      "resource": "/SSP-IS-FAIR-2026-M5/BIO-M5-2-10.png",
+      "resource_type": "image",
+      "width": "84.90",
+      "height": "120.00",
+      "location": "[-2.767,-29.923,2.000]",
+      "vector": "[0.0,1.0]",
+      "metadata": "BIO-M5-2-10"
+    },
+    "BIO-M5-2-19": {
+      "resource": "/SSP-IS-FAIR-2026-M5/BIO-M5-2-19.jpg",
+      "resource_type": "image",
+      "width": "98.18",
+      "height": "120.00",
+      "location": "[13.333,-29.923,2.000]",
+      "vector": "[0.0,1.0]",
+      "metadata": "BIO-M5-2-19"
+    },
+    "BIO-M5-2-23": {
+      "resource": "/SSP-IS-FAIR-2026-M5/BIO-M5-2-23.jpg",
+      "resource_type": "image",
+      "width": "84.89",
+      "height": "120.00",
+      "location": "[2.515,29.926,2.000]",
+      "vector": "[-0.0,-1.0]",
+      "metadata": "BIO-M5-2-23"
+    },
+    "BIO-M5-2-25": {
+      "resource": "/SSP-IS-FAIR-2026-M5/BIO-M5-2-25.png",
+      "resource_type": "image",
+      "width": "84.90",
+      "height": "120.00",
+      "location": "[-12.987,29.926,2.000]",
+      "vector": "[-0.0,-1.0]",
+      "metadata": "BIO-M5-2-25"
+    },
+    "BIO-M5-2-26": {
+      "resource": "/SSP-IS-FAIR-2026-M5/BIO-M5-2-26.jpg",
+      "resource_type": "image",
+      "width": "84.90",
+      "height": "120.00",
+      "location": "[-14.966,-24.958,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "BIO-M5-2-26"
+    },
+    "BIO-M5-2-27": {
+      "resource": "/SSP-IS-FAIR-2026-M5/BIO-M5-2-27.jpg",
+      "resource_type": "image",
+      "width": "84.83",
+      "height": "120.00",
+      "location": "[14.954,25.214,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "BIO-M5-2-27"
+    },
+    "BIO-M5-2-6": {
+      "resource": "/SSP-IS-FAIR-2026-M5/BIO-M5-2-6.png",
+      "resource_type": "image",
+      "width": "98.18",
+      "height": "120.00",
+      "location": "[-14.966,-22.235,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "BIO-M5-2-6"
+    },
+    "BIO-M5-2-8": {
+      "resource": "/SSP-IS-FAIR-2026-M5/BIO-M5-2-8.png",
+      "resource_type": "image",
+      "width": "98.18",
+      "height": "120.00",
+      "location": "[14.954,22.480,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "BIO-M5-2-8"
+    },
+    "BIO-M5-3-12": {
+      "resource": "/SSP-IS-FAIR-2026-M5/BIO-M5-3-12.png",
+      "resource_type": "image",
+      "width": "84.83",
+      "height": "120.00",
+      "location": "[-14.966,-19.513,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "BIO-M5-3-12"
+    },
+    "BIO-M5-3-13": {
+      "resource": "/SSP-IS-FAIR-2026-M5/BIO-M5-3-13.png",
+      "resource_type": "image",
+      "width": "98.18",
+      "height": "120.00",
+      "location": "[14.954,19.607,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "BIO-M5-3-13"
+    },
+    "BIO-M5-3-19": {
+      "resource": "/SSP-IS-FAIR-2026-M5/BIO-M5-3-19.png",
+      "resource_type": "image",
+      "width": "98.18",
+      "height": "120.00",
+      "location": "[-14.966,-16.790,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "BIO-M5-3-19"
+    },
+    "BIO-M5-3-25": {
+      "resource": "/SSP-IS-FAIR-2026-M5/BIO-M5-3-25.jpg",
+      "resource_type": "image",
+      "width": "98.18",
+      "height": "120.00",
+      "location": "[14.954,16.733,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "BIO-M5-3-25"
+    },
+    "BIO-M5-3-31": {
+      "resource": "/SSP-IS-FAIR-2026-M5/BIO-M5-3-31.png",
+      "resource_type": "image",
+      "width": "84.90",
+      "height": "120.00",
+      "location": "[6.320,-17.328,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "BIO-M5-3-31"
+    },
+    "BIO-M5-3-32": {
+      "resource": "/SSP-IS-FAIR-2026-M5/BIO-M5-3-32.jpg",
+      "resource_type": "image",
+      "width": "98.18",
+      "height": "120.00",
+      "location": "[6.320,12.571,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "BIO-M5-3-32"
+    },
+    "BIO-M5-3-39": {
+      "resource": "/SSP-IS-FAIR-2026-M5/BIO-M5-3-39.jpg",
+      "resource_type": "image",
+      "width": "84.83",
+      "height": "120.00",
+      "location": "[-5.669,-17.329,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "BIO-M5-3-39"
+    },
+    "BIO-M5-3-7": {
+      "resource": "/SSP-IS-FAIR-2026-M5/BIO-M5-3-7.jpg",
+      "resource_type": "image",
+      "width": "98.18",
+      "height": "120.00",
+      "location": "[-5.662,12.386,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "BIO-M5-3-7"
+    },
+    "CHEM-M5-1-12": {
+      "resource": "/SSP-IS-FAIR-2026-M5/CHEM-M5-1-12.png",
+      "resource_type": "image",
+      "width": "98.18",
+      "height": "120.00",
+      "location": "[5.667,-12.400,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "CHEM-M5-1-12"
+    },
+    "COM-M5-2-13": {
+      "resource": "/SSP-IS-FAIR-2026-M5/COM-M5-2-13.png",
+      "resource_type": "image",
+      "width": "98.18",
+      "height": "120.00",
+      "location": "[5.667,17.578,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "COM-M5-2-13"
+    },
+    "COM-M5-6-23": {
+      "resource": "/SSP-IS-FAIR-2026-M5/COM-M5-6-23.jpg",
+      "resource_type": "image",
+      "width": "98.18",
+      "height": "120.00",
+      "location": "[-6.342,-12.400,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "COM-M5-6-23"
+    },
+    "COM-M5-9-37": {
+      "resource": "/SSP-IS-FAIR-2026-M5/COM-M5-9-37.jpg",
+      "resource_type": "image",
+      "width": "84.84",
+      "height": "120.00",
+      "location": "[-6.341,17.499,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "COM-M5-9-37"
+    },
+    "ECON-M5-10-24": {
+      "resource": "/SSP-IS-FAIR-2026-M5/ECON-M5-10-24.jpg",
+      "resource_type": "image",
+      "width": "84.84",
+      "height": "120.00",
+      "location": "[-5.335,-29.923,2.000]",
+      "vector": "[0.0,1.0]",
+      "metadata": "ECON-M5-10-24"
+    },
+    "ENG-M5-10-9": {
+      "resource": "/SSP-IS-FAIR-2026-M5/ENG-M5-10-9.png",
+      "resource_type": "image",
+      "width": "84.83",
+      "height": "120.00",
+      "location": "[10.626,-29.923,2.000]",
+      "vector": "[0.0,1.0]",
+      "metadata": "ENG-M5-10-9"
+    },
+    "ENG-M5-13-25": {
+      "resource": "/SSP-IS-FAIR-2026-M5/ENG-M5-13-25.png",
+      "resource_type": "image",
+      "width": "98.18",
+      "height": "120.00",
+      "location": "[5.221,29.926,2.000]",
+      "vector": "[-0.0,-1.0]",
+      "metadata": "ENG-M5-13-25"
+    },
+    "ENG-M5-6-26": {
+      "resource": "/SSP-IS-FAIR-2026-M5/ENG-M5-6-26.jpg",
+      "resource_type": "image",
+      "width": "84.83",
+      "height": "120.00",
+      "location": "[-10.419,29.926,2.000]",
+      "vector": "[-0.0,-1.0]",
+      "metadata": "ENG-M5-6-26"
+    },
+    "MATH-M5-1-17": {
+      "resource": "/SSP-IS-FAIR-2026-M5/MATH-M5-1-17.jpg",
+      "resource_type": "image",
+      "width": "84.83",
+      "height": "120.00",
+      "location": "[-14.966,-14.068,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "MATH-M5-1-17"
+    },
+    "MATH-M5-1-18": {
+      "resource": "/SSP-IS-FAIR-2026-M5/MATH-M5-1-18.PNG",
+      "resource_type": "image",
+      "width": "84.83",
+      "height": "120.00",
+      "location": "[14.954,13.999,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "MATH-M5-1-18"
+    },
+    "MATH-M5-11-12": {
+      "resource": "/SSP-IS-FAIR-2026-M5/MATH-M5-11-12.JPG",
+      "resource_type": "image",
+      "width": "84.89",
+      "height": "120.00",
+      "location": "[-14.966,-11.484,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "MATH-M5-11-12"
+    },
+    "MATH-M5-13-12": {
+      "resource": "/SSP-IS-FAIR-2026-M5/MATH-M5-13-12.JPG",
+      "resource_type": "image",
+      "width": "84.89",
+      "height": "120.00",
+      "location": "[14.954,11.404,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "MATH-M5-13-12"
+    },
+    "MATH-M5-2-22": {
+      "resource": "/SSP-IS-FAIR-2026-M5/MATH-M5-2-22.JPG",
+      "resource_type": "image",
+      "width": "84.84",
+      "height": "120.00",
+      "location": "[-14.966,-8.900,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "MATH-M5-2-22"
+    },
+    "MATH-M5-3-14": {
+      "resource": "/SSP-IS-FAIR-2026-M5/MATH-M5-3-14.JPG",
+      "resource_type": "image",
+      "width": "84.89",
+      "height": "120.00",
+      "location": "[14.954,8.807,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "MATH-M5-3-14"
+    },
+    "MATH-M5-3-8": {
+      "resource": "/SSP-IS-FAIR-2026-M5/MATH-M5-3-8.JPG",
+      "resource_type": "image",
+      "width": "98.18",
+      "height": "120.00",
+      "location": "[-14.966,-6.177,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "MATH-M5-3-8"
+    },
+    "MATH-M5-4-15": {
+      "resource": "/SSP-IS-FAIR-2026-M5/MATH-M5-4-15.png",
+      "resource_type": "image",
+      "width": "84.83",
+      "height": "120.00",
+      "location": "[14.954,6.211,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "MATH-M5-4-15"
+    },
+    "MATH-M5-4-23": {
+      "resource": "/SSP-IS-FAIR-2026-M5/MATH-M5-4-23.JPG",
+      "resource_type": "image",
+      "width": "84.89",
+      "height": "120.00",
+      "location": "[6.320,-14.702,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "MATH-M5-4-23"
+    },
+    "MATH-M5-4-24": {
+      "resource": "/SSP-IS-FAIR-2026-M5/MATH-M5-4-24.JPG",
+      "resource_type": "image",
+      "width": "84.84",
+      "height": "120.00",
+      "location": "[6.320,15.289,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "MATH-M5-4-24"
+    },
+    "MATH-M5-4-25": {
+      "resource": "/SSP-IS-FAIR-2026-M5/MATH-M5-4-25.png",
+      "resource_type": "image",
+      "width": "84.90",
+      "height": "120.00",
+      "location": "[-5.669,-14.703,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "MATH-M5-4-25"
+    },
+    "MATH-M5-4-26": {
+      "resource": "/SSP-IS-FAIR-2026-M5/MATH-M5-4-26.jpg",
+      "resource_type": "image",
+      "width": "84.83",
+      "height": "120.00",
+      "location": "[-5.662,15.151,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "MATH-M5-4-26"
+    },
+    "MATH-M5-4-27": {
+      "resource": "/SSP-IS-FAIR-2026-M5/MATH-M5-4-27.png",
+      "resource_type": "image",
+      "width": "84.83",
+      "height": "120.00",
+      "location": "[5.667,-15.118,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "MATH-M5-4-27"
+    },
+    "MATH-M5-4-31": {
+      "resource": "/SSP-IS-FAIR-2026-M5/MATH-M5-4-31.JPG",
+      "resource_type": "image",
+      "width": "84.84",
+      "height": "120.00",
+      "location": "[5.667,14.872,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "MATH-M5-4-31"
+    },
+    "MATH-M5-4-38": {
+      "resource": "/SSP-IS-FAIR-2026-M5/MATH-M5-4-38.jpg",
+      "resource_type": "image",
+      "width": "84.83",
+      "height": "120.00",
+      "location": "[-6.342,-15.118,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "MATH-M5-4-38"
+    },
+    "MATH-M5-4-5": {
+      "resource": "/SSP-IS-FAIR-2026-M5/MATH-M5-4-5.jpg",
+      "resource_type": "image",
+      "width": "84.90",
+      "height": "120.00",
+      "location": "[-6.341,14.873,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "MATH-M5-4-5"
+    },
+    "MATH-M5-5-13": {
+      "resource": "/SSP-IS-FAIR-2026-M5/MATH-M5-5-13.JPG",
+      "resource_type": "image",
+      "width": "84.84",
+      "height": "120.00",
+      "location": "[-7.902,-29.923,2.000]",
+      "vector": "[0.0,1.0]",
+      "metadata": "MATH-M5-5-13"
+    },
+    "MATH-M5-5-14": {
+      "resource": "/SSP-IS-FAIR-2026-M5/MATH-M5-5-14.JPG",
+      "resource_type": "image",
+      "width": "84.89",
+      "height": "120.00",
+      "location": "[8.058,-29.923,2.000]",
+      "vector": "[0.0,1.0]",
+      "metadata": "MATH-M5-5-14"
+    },
+    "MATH-M5-5-15": {
+      "resource": "/SSP-IS-FAIR-2026-M5/MATH-M5-5-15.jpeg",
+      "resource_type": "image",
+      "width": "84.83",
+      "height": "120.00",
+      "location": "[-14.966,-3.455,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "MATH-M5-5-15"
+    },
+    "MATH-M5-5-2": {
+      "resource": "/SSP-IS-FAIR-2026-M5/MATH-M5-5-2.jpg",
+      "resource_type": "image",
+      "width": "84.90",
+      "height": "120.00",
+      "location": "[14.954,3.616,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "MATH-M5-5-2"
+    },
+    "MATH-M5-5-24": {
+      "resource": "/SSP-IS-FAIR-2026-M5/MATH-M5-5-24.JPG",
+      "resource_type": "image",
+      "width": "84.89",
+      "height": "120.00",
+      "location": "[7.928,29.926,2.000]",
+      "vector": "[-0.0,-1.0]",
+      "metadata": "MATH-M5-5-24"
+    },
+    "MATH-M5-5-24 (2)": {
+      "resource": "/SSP-IS-FAIR-2026-M5/MATH-M5-5-24.PNG",
+      "resource_type": "image",
+      "width": "84.90",
+      "height": "120.00",
+      "location": "[-7.851,29.926,2.000]",
+      "vector": "[-0.0,-1.0]",
+      "metadata": "MATH-M5-5-24"
+    },
+    "MATH-M5-5-26": {
+      "resource": "/SSP-IS-FAIR-2026-M5/MATH-M5-5-26.jpg",
+      "resource_type": "image",
+      "width": "84.90",
+      "height": "120.00",
+      "location": "[-14.966,-0.870,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "MATH-M5-5-26"
+    },
+    "MATH-M5-5-27": {
+      "resource": "/SSP-IS-FAIR-2026-M5/MATH-M5-5-27.jpg",
+      "resource_type": "image",
+      "width": "84.90",
+      "height": "120.00",
+      "location": "[14.954,1.019,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "MATH-M5-5-27"
+    },
+    "MATH-M5-5-28": {
+      "resource": "/SSP-IS-FAIR-2026-M5/MATH-M5-5-28.jpg",
+      "resource_type": "image",
+      "width": "84.83",
+      "height": "120.00",
+      "location": "[-14.966,1.714,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "MATH-M5-5-28"
+    },
+    "MATH-M5-5-33": {
+      "resource": "/SSP-IS-FAIR-2026-M5/MATH-M5-5-33.jpg",
+      "resource_type": "image",
+      "width": "84.83",
+      "height": "120.00",
+      "location": "[14.954,-1.577,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "MATH-M5-5-33"
+    },
+    "MATH-M5-5-34": {
+      "resource": "/SSP-IS-FAIR-2026-M5/MATH-M5-5-34.jpg",
+      "resource_type": "image",
+      "width": "84.83",
+      "height": "120.00",
+      "location": "[-14.966,4.297,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "MATH-M5-5-34"
+    },
+    "MATH-M5-5-35": {
+      "resource": "/SSP-IS-FAIR-2026-M5/MATH-M5-5-35.jpg",
+      "resource_type": "image",
+      "width": "84.90",
+      "height": "120.00",
+      "location": "[14.954,-4.173,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "MATH-M5-5-35"
+    },
+    "MATH-M5-5-39": {
+      "resource": "/SSP-IS-FAIR-2026-M5/MATH-M5-5-39.jpg",
+      "resource_type": "image",
+      "width": "84.89",
+      "height": "120.00",
+      "location": "[6.320,-12.075,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "MATH-M5-5-39"
+    },
+    "MATH-M5-6-21": {
+      "resource": "/SSP-IS-FAIR-2026-M5/MATH-M5-6-21.PNG",
+      "resource_type": "image",
+      "width": "84.90",
+      "height": "120.00",
+      "location": "[6.320,17.869,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "MATH-M5-6-21"
+    },
+    "MATH-M5-6-24": {
+      "resource": "/SSP-IS-FAIR-2026-M5/MATH-M5-6-24.png",
+      "resource_type": "image",
+      "width": "84.90",
+      "height": "120.00",
+      "location": "[-5.669,-12.076,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "MATH-M5-6-24"
+    },
+    "MATH-M5-6-31": {
+      "resource": "/SSP-IS-FAIR-2026-M5/MATH-M5-6-31.JPG",
+      "resource_type": "image",
+      "width": "84.84",
+      "height": "120.00",
+      "location": "[-5.662,17.777,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "MATH-M5-6-31"
+    },
+    "MATH-M5-6-36": {
+      "resource": "/SSP-IS-FAIR-2026-M5/MATH-M5-6-36.png",
+      "resource_type": "image",
+      "width": "84.90",
+      "height": "120.00",
+      "location": "[5.667,-17.698,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "MATH-M5-6-36"
+    },
+    "MATH-M5-6-37": {
+      "resource": "/SSP-IS-FAIR-2026-M5/MATH-M5-6-37.jpg",
+      "resource_type": "image",
+      "width": "98.10",
+      "height": "120.00",
+      "location": "[5.667,12.166,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "MATH-M5-6-37"
+    },
+    "MATH-M5-7-27": {
+      "resource": "/SSP-IS-FAIR-2026-M5/MATH-M5-7-27.png",
+      "resource_type": "image",
+      "width": "84.90",
+      "height": "120.00",
+      "location": "[-6.342,-17.698,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "MATH-M5-7-27"
+    },
+    "MATH-M5-7-28": {
+      "resource": "/SSP-IS-FAIR-2026-M5/MATH-M5-7-28.jpg",
+      "resource_type": "image",
+      "width": "84.83",
+      "height": "120.00",
+      "location": "[-6.341,12.246,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "MATH-M5-7-28"
+    },
+    "MATH-M5-7-29": {
+      "resource": "/SSP-IS-FAIR-2026-M5/MATH-M5-7-29.PNG",
+      "resource_type": "image",
+      "width": "84.83",
+      "height": "120.00",
+      "location": "[-14.966,6.880,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "MATH-M5-7-29"
+    },
+    "MATH-M5-7-30": {
+      "resource": "/SSP-IS-FAIR-2026-M5/MATH-M5-7-30.png",
+      "resource_type": "image",
+      "width": "84.83",
+      "height": "120.00",
+      "location": "[14.954,-6.769,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "MATH-M5-7-30"
+    },
+    "MATH-M5-7-35": {
+      "resource": "/SSP-IS-FAIR-2026-M5/MATH-M5-7-35.jpg",
+      "resource_type": "image",
+      "width": "84.83",
+      "height": "120.00",
+      "location": "[-10.469,-29.923,2.000]",
+      "vector": "[0.0,1.0]",
+      "metadata": "MATH-M5-7-35"
+    },
+    "MATH-M5-7-36": {
+      "resource": "/SSP-IS-FAIR-2026-M5/MATH-M5-7-36.JPG",
+      "resource_type": "image",
+      "width": "84.84",
+      "height": "120.00",
+      "location": "[5.490,-29.923,2.000]",
+      "vector": "[0.0,1.0]",
+      "metadata": "MATH-M5-7-36"
+    },
+    "MATH-M5-7-37": {
+      "resource": "/SSP-IS-FAIR-2026-M5/MATH-M5-7-37.png",
+      "resource_type": "image",
+      "width": "84.90",
+      "height": "120.00",
+      "location": "[10.497,29.926,2.000]",
+      "vector": "[-0.0,-1.0]",
+      "metadata": "MATH-M5-7-37"
+    },
+    "MATH-M5-8-29": {
+      "resource": "/SSP-IS-FAIR-2026-M5/MATH-M5-8-29.JPG",
+      "resource_type": "image",
+      "width": "84.89",
+      "height": "120.00",
+      "location": "[-5.283,29.926,2.000]",
+      "vector": "[-0.0,-1.0]",
+      "metadata": "MATH-M5-8-29"
+    },
+    "MATH-M5-8-36": {
+      "resource": "/SSP-IS-FAIR-2026-M5/MATH-M5-8-36.JPG",
+      "resource_type": "image",
+      "width": "84.84",
+      "height": "120.00",
+      "location": "[-14.966,9.464,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "MATH-M5-8-36"
+    },
+    "MATH-M5-9-14": {
+      "resource": "/SSP-IS-FAIR-2026-M5/MATH-M5-9-14.png",
+      "resource_type": "image",
+      "width": "84.83",
+      "height": "120.00",
+      "location": "[14.954,-9.364,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "MATH-M5-9-14"
+    },
+    "MATH-M5-9-31": {
+      "resource": "/SSP-IS-FAIR-2026-M5/MATH-M5-9-31.png",
+      "resource_type": "image",
+      "width": "84.83",
+      "height": "120.00",
+      "location": "[-14.966,12.047,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "MATH-M5-9-31"
+    },
+    "PHY-M5-1-1": {
+      "resource": "/SSP-IS-FAIR-2026-M5/PHY-M5-1-1.png",
+      "resource_type": "image",
+      "width": "98.18",
+      "height": "120.00",
+      "location": "[14.954,-12.098,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "PHY-M5-1-1"
+    },
+    "PHY-M5-1-15": {
+      "resource": "/SSP-IS-FAIR-2026-M5/PHY-M5-1-15.png",
+      "resource_type": "image",
+      "width": "84.83",
+      "height": "120.00",
+      "location": "[-14.966,14.631,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "PHY-M5-1-15"
+    },
+    "PHY-M5-1-19": {
+      "resource": "/SSP-IS-FAIR-2026-M5/PHY-M5-1-19.jpg",
+      "resource_type": "image",
+      "width": "84.83",
+      "height": "120.00",
+      "location": "[14.954,-14.832,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "PHY-M5-1-19"
+    },
+    "PHY-M5-1-20": {
+      "resource": "/SSP-IS-FAIR-2026-M5/PHY-M5-1-20.jpeg",
+      "resource_type": "image",
+      "width": "84.83",
+      "height": "120.00",
+      "location": "[6.320,-9.449,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "PHY-M5-1-20"
+    },
+    "PHY-M5-1-22": {
+      "resource": "/SSP-IS-FAIR-2026-M5/PHY-M5-1-22.JPG",
+      "resource_type": "image",
+      "width": "84.83",
+      "height": "120.00",
+      "location": "[6.320,20.450,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "PHY-M5-1-22"
+    },
+    "PHY-M5-3-28": {
+      "resource": "/SSP-IS-FAIR-2026-M5/PHY-M5-3-28.jpg",
+      "resource_type": "image",
+      "width": "84.90",
+      "height": "120.00",
+      "location": "[-5.669,-9.449,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "PHY-M5-3-28"
+    },
+    "PHY-M5-3-30": {
+      "resource": "/SSP-IS-FAIR-2026-M5/PHY-M5-3-30.JPG",
+      "resource_type": "image",
+      "width": "84.83",
+      "height": "120.00",
+      "location": "[-5.662,20.403,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "PHY-M5-3-30"
+    },
+    "PHY-M5-3-36": {
+      "resource": "/SSP-IS-FAIR-2026-M5/PHY-M5-3-36.png",
+      "resource_type": "image",
+      "width": "84.83",
+      "height": "120.00",
+      "location": "[5.667,-20.279,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "PHY-M5-3-36"
+    },
+    "PHY-M5-3-4": {
+      "resource": "/SSP-IS-FAIR-2026-M5/PHY-M5-3-4.jpg",
+      "resource_type": "image",
+      "width": "84.83",
+      "height": "120.00",
+      "location": "[5.667,9.461,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "PHY-M5-3-4"
+    },
+    "PHY-M5-4-1": {
+      "resource": "/SSP-IS-FAIR-2026-M5/PHY-M5-4-1.png",
+      "resource_type": "image",
+      "width": "84.83",
+      "height": "120.00",
+      "location": "[-6.342,-20.279,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "PHY-M5-4-1"
+    },
+    "PHY-M5-4-21": {
+      "resource": "/SSP-IS-FAIR-2026-M5/PHY-M5-4-21.jpg",
+      "resource_type": "image",
+      "width": "84.83",
+      "height": "120.00",
+      "location": "[-6.341,9.620,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "PHY-M5-4-21"
+    },
+    "PHY-M5-5-23": {
+      "resource": "/SSP-IS-FAIR-2026-M5/PHY-M5-5-23.jpg",
+      "resource_type": "image",
+      "width": "84.90",
+      "height": "120.00",
+      "location": "[-14.966,17.215,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "PHY-M5-5-23"
+    },
+    "PHY-M5-5-6": {
+      "resource": "/SSP-IS-FAIR-2026-M5/PHY-M5-5-6.png",
+      "resource_type": "image",
+      "width": "84.90",
+      "height": "120.00",
+      "location": "[14.954,-17.428,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "PHY-M5-5-6"
+    },
+    "PHY-M5-6-14": {
+      "resource": "/SSP-IS-FAIR-2026-M5/PHY-M5-6-14.jpg",
+      "resource_type": "image",
+      "width": "84.83",
+      "height": "120.00",
+      "location": "[-13.037,-29.923,2.000]",
+      "vector": "[0.0,1.0]",
+      "metadata": "PHY-M5-6-14"
+    },
+    "PHY-M5-6-30": {
+      "resource": "/SSP-IS-FAIR-2026-M5/PHY-M5-6-30.JPG",
+      "resource_type": "image",
+      "width": "98.18",
+      "height": "120.00",
+      "location": "[2.784,-29.923,2.000]",
+      "vector": "[0.0,1.0]",
+      "metadata": "PHY-M5-6-30"
+    },
+    "SCI-M5-1-34": {
+      "resource": "/SSP-IS-FAIR-2026-M5/SCI-M5-1-34.jpg",
+      "resource_type": "image",
+      "width": "98.18",
+      "height": "120.00",
+      "location": "[-14.966,19.938,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "SCI-M5-1-34"
+    },
+    "SOC-M5-1-35": {
+      "resource": "/SSP-IS-FAIR-2026-M5/SOC-M5-1-35.jpg",
+      "resource_type": "image",
+      "width": "84.84",
+      "height": "120.00",
+      "location": "[14.954,-20.024,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "SOC-M5-1-35"
+    },
+    "SOC-M5-11-14": {
+      "resource": "/SSP-IS-FAIR-2026-M5/SOC-M5-11-14.jpg",
+      "resource_type": "image",
+      "width": "98.19",
+      "height": "120.00",
+      "location": "[13.204,29.926,2.000]",
+      "vector": "[-0.0,-1.0]",
+      "metadata": "SOC-M5-11-14"
+    },
+    "SOC-M5-11-33": {
+      "resource": "/SSP-IS-FAIR-2026-M5/SOC-M5-11-33.jpg",
+      "resource_type": "image",
+      "width": "84.89",
+      "height": "120.00",
+      "location": "[-2.714,29.926,2.000]",
+      "vector": "[-0.0,-1.0]",
+      "metadata": "SOC-M5-11-33"
+    },
+    "SOC-M5-12-12": {
+      "resource": "/SSP-IS-FAIR-2026-M5/SOC-M5-12-12.jpg",
+      "resource_type": "image",
+      "width": "84.84",
+      "height": "120.00",
+      "location": "[-14.966,22.661,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "SOC-M5-12-12"
+    },
+    "SOC-M5-12-8": {
+      "resource": "/SSP-IS-FAIR-2026-M5/SOC-M5-12-8.jpg",
+      "resource_type": "image",
+      "width": "84.75",
+      "height": "120.00",
+      "location": "[14.954,-22.618,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "SOC-M5-12-8"
+    },
+    "SOC-M5-13-27": {
+      "resource": "/SSP-IS-FAIR-2026-M5/SOC-M5-13-27.jpg",
+      "resource_type": "image",
+      "width": "84.47",
+      "height": "120.00",
+      "location": "[-14.966,25.241,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "SOC-M5-13-27"
+    },
+    "SOC-M5-4-29": {
+      "resource": "/SSP-IS-FAIR-2026-M5/SOC-M5-4-29.jpg",
+      "resource_type": "image",
+      "width": "84.84",
+      "height": "120.00",
+      "location": "[14.954,-25.212,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "SOC-M5-4-29"
+    },
+    "SOC-M5-4-3": {
+      "resource": "/SSP-IS-FAIR-2026-M5/SOC-M5-4-3.jpg",
+      "resource_type": "image",
+      "width": "84.84",
+      "height": "120.00",
+      "location": "[-14.966,27.820,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "SOC-M5-4-3"
+    },
+    "SOC-M5-4-8": {
+      "resource": "/SSP-IS-FAIR-2026-M5/SOC-M5-4-8.jpg",
+      "resource_type": "image",
+      "width": "84.89",
+      "height": "120.00",
+      "location": "[14.954,-27.808,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "SOC-M5-4-8"
+    },
+    "root": {
+      "resource": "root.glb",
+      "resource_type": "door"
+    },
+    "SSP-IS-FAIR-2026-M5#1": {
+      "resource": "SSP-IS-FAIR-2026-M5#1.glb",
+      "resource_type": "door"
+    }
+  },
+  "SSP-IS-FAIR-2026-M5#1": {
+    "parent": "SSP-IS-FAIR-2026-M5",
+    "resource": "SSP-IS-FAIR-2026-M5#1.glb",
+    "template": "T_small_B.glb",
+    "SOC-M5-5-12": {
+      "resource": "/SSP-IS-FAIR-2026-M5/SOC-M5-5-12.jpg",
+      "resource_type": "image",
+      "width": "84.89",
+      "height": "120.00",
+      "location": "[14.922,11.674,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "SOC-M5-5-12"
+    },
+    "SOC-M5-5-36": {
+      "resource": "/SSP-IS-FAIR-2026-M5/SOC-M5-5-36.jpg",
+      "resource_type": "image",
+      "width": "84.89",
+      "height": "120.00",
+      "location": "[-14.929,-11.719,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "SOC-M5-5-36"
+    },
+    "SOC-M5-5-8": {
+      "resource": "/SSP-IS-FAIR-2026-M5/SOC-M5-5-8.jpg",
+      "resource_type": "image",
+      "width": "84.89",
+      "height": "120.00",
+      "location": "[3.586,14.922,2.000]",
+      "vector": "[0.0,-1.0]",
+      "metadata": "SOC-M5-5-8"
+    },
+    "SOC-M5-5-9": {
+      "resource": "/SSP-IS-FAIR-2026-M5/SOC-M5-5-9.jpg",
+      "resource_type": "image",
+      "width": "84.83",
+      "height": "120.00",
+      "location": "[-12.680,14.912,2.000]",
+      "vector": "[0.0,-1.0]",
+      "metadata": "SOC-M5-5-9"
+    },
+    "SOC-M5-6-27": {
+      "resource": "/SSP-IS-FAIR-2026-M5/SOC-M5-6-27.jpg",
+      "resource_type": "image",
+      "width": "84.89",
+      "height": "120.00",
+      "location": "[12.458,-14.926,2.000]",
+      "vector": "[0.0,1.0]",
+      "metadata": "SOC-M5-6-27"
+    },
+    "SOC-M5-7-12": {
+      "resource": "/SSP-IS-FAIR-2026-M5/SOC-M5-7-12.jpg",
+      "resource_type": "image",
+      "width": "84.84",
+      "height": "120.00",
+      "location": "[-3.531,-14.926,2.000]",
+      "vector": "[0.0,1.0]",
+      "metadata": "SOC-M5-7-12"
+    },
+    "SOC-M5-7-8": {
+      "resource": "/SSP-IS-FAIR-2026-M5/SOC-M5-7-8.jpg",
+      "resource_type": "image",
+      "width": "84.83",
+      "height": "120.00",
+      "location": "[14.922,7.955,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "SOC-M5-7-8"
+    },
+    "SOC-M5-8-2": {
+      "resource": "/SSP-IS-FAIR-2026-M5/SOC-M5-8-2.jpg",
+      "resource_type": "image",
+      "width": "84.84",
+      "height": "120.00",
+      "location": "[-14.929,-8.005,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "SOC-M5-8-2"
+    },
+    "SOC-M5-8-20": {
+      "resource": "/SSP-IS-FAIR-2026-M5/SOC-M5-8-20.jpg",
+      "resource_type": "image",
+      "width": "84.84",
+      "height": "120.00",
+      "location": "[14.922,4.236,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "SOC-M5-8-20"
+    },
+    "SOC-M5-8-25": {
+      "resource": "/SSP-IS-FAIR-2026-M5/SOC-M5-8-25.jpg",
+      "resource_type": "image",
+      "width": "84.83",
+      "height": "120.00",
+      "location": "[-14.929,-4.292,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "SOC-M5-8-25"
+    },
+    "SOC-M5-8-31": {
+      "resource": "/SSP-IS-FAIR-2026-M5/SOC-M5-8-31.png",
+      "resource_type": "image",
+      "width": "84.83",
+      "height": "120.00",
+      "location": "[6.543,14.922,2.000]",
+      "vector": "[0.0,-1.0]",
+      "metadata": "SOC-M5-8-31"
+    },
+    "TH-M5-10-16": {
+      "resource": "/SSP-IS-FAIR-2026-M5/TH-M5-10-16.jpg",
+      "resource_type": "image",
+      "width": "98.27",
+      "height": "120.00",
+      "location": "[-9.749,14.912,2.000]",
+      "vector": "[0.0,-1.0]",
+      "metadata": "TH-M5-10-16"
+    },
+    "TH-M5-10-21": {
+      "resource": "/SSP-IS-FAIR-2026-M5/TH-M5-10-21.jpg",
+      "resource_type": "image",
+      "width": "85.16",
+      "height": "120.00",
+      "location": "[9.498,-14.926,2.000]",
+      "vector": "[0.0,1.0]",
+      "metadata": "TH-M5-10-21"
+    },
+    "TH-M5-11-28": {
+      "resource": "/SSP-IS-FAIR-2026-M5/TH-M5-11-28.jpg",
+      "resource_type": "image",
+      "width": "84.89",
+      "height": "120.00",
+      "location": "[-6.378,-14.926,2.000]",
+      "vector": "[0.0,1.0]",
+      "metadata": "TH-M5-11-28"
+    },
+    "TH-M5-11-8": {
+      "resource": "/SSP-IS-FAIR-2026-M5/TH-M5-11-8.jpg",
+      "resource_type": "image",
+      "width": "96.00",
+      "height": "120.00",
+      "location": "[14.922,0.401,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "TH-M5-11-8"
+    },
+    "TH-M5-12-1": {
+      "resource": "/SSP-IS-FAIR-2026-M5/TH-M5-12-1.jpg",
+      "resource_type": "image",
+      "width": "98.16",
+      "height": "120.00",
+      "location": "[-14.929,-0.440,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "TH-M5-12-1"
+    },
+    "TH-M5-12-14": {
+      "resource": "/SSP-IS-FAIR-2026-M5/TH-M5-12-14.jpg",
+      "resource_type": "image",
+      "width": "98.18",
+      "height": "120.00",
+      "location": "[14.922,-3.573,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "TH-M5-12-14"
+    },
+    "TH-M5-12-18": {
+      "resource": "/SSP-IS-FAIR-2026-M5/TH-M5-12-18.jpg",
+      "resource_type": "image",
+      "width": "98.19",
+      "height": "120.00",
+      "location": "[-14.929,3.552,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "TH-M5-12-18"
+    },
+    "TH-M5-12-28": {
+      "resource": "/SSP-IS-FAIR-2026-M5/TH-M5-12-28.jpg",
+      "resource_type": "image",
+      "width": "84.85",
+      "height": "120.00",
+      "location": "[9.500,14.922,2.000]",
+      "vector": "[0.0,-1.0]",
+      "metadata": "TH-M5-12-28"
+    },
+    "TH-M5-12-33": {
+      "resource": "/SSP-IS-FAIR-2026-M5/TH-M5-12-33.jpg",
+      "resource_type": "image",
+      "width": "98.19",
+      "height": "120.00",
+      "location": "[-6.678,14.912,2.000]",
+      "vector": "[0.0,-1.0]",
+      "metadata": "TH-M5-12-33"
+    },
+    "TH-M5-13-14": {
+      "resource": "/SSP-IS-FAIR-2026-M5/TH-M5-13-14.jpg",
+      "resource_type": "image",
+      "width": "84.84",
+      "height": "120.00",
+      "location": "[6.539,-14.926,2.000]",
+      "vector": "[0.0,1.0]",
+      "metadata": "TH-M5-13-14"
+    },
+    "TH-M5-13-19": {
+      "resource": "/SSP-IS-FAIR-2026-M5/TH-M5-13-19.jpg",
+      "resource_type": "image",
+      "width": "98.18",
+      "height": "120.00",
+      "location": "[-9.363,-14.926,2.000]",
+      "vector": "[0.0,1.0]",
+      "metadata": "TH-M5-13-19"
+    },
+    "TH-M5-13-26": {
+      "resource": "/SSP-IS-FAIR-2026-M5/TH-M5-13-26.jpg",
+      "resource_type": "image",
+      "width": "98.18",
+      "height": "120.00",
+      "location": "[14.922,-7.569,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "TH-M5-13-26"
+    },
+    "TH-M5-2-28": {
+      "resource": "/SSP-IS-FAIR-2026-M5/TH-M5-2-28.jpg",
+      "resource_type": "image",
+      "width": "98.16",
+      "height": "120.00",
+      "location": "[-14.929,7.543,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "TH-M5-2-28"
+    },
+    "TH-M5-2-5": {
+      "resource": "/SSP-IS-FAIR-2026-M5/TH-M5-2-5.jpg",
+      "resource_type": "image",
+      "width": "98.23",
+      "height": "120.00",
+      "location": "[14.922,-11.567,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "TH-M5-2-5"
+    },
+    "TH-M5-4-35": {
+      "resource": "/SSP-IS-FAIR-2026-M5/TH-M5-4-35.jpg",
+      "resource_type": "image",
+      "width": "98.16",
+      "height": "120.00",
+      "location": "[-14.929,11.534,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "TH-M5-4-35"
+    },
+    "TH-M5-5-31": {
+      "resource": "/SSP-IS-FAIR-2026-M5/TH-M5-5-31.jpg",
+      "resource_type": "image",
+      "width": "84.84",
+      "height": "120.00",
+      "location": "[12.457,14.922,2.000]",
+      "vector": "[0.0,-1.0]",
+      "metadata": "TH-M5-5-31"
+    },
+    "TH-M5-6-33": {
+      "resource": "/SSP-IS-FAIR-2026-M5/TH-M5-6-33.jpg",
+      "resource_type": "image",
+      "width": "97.86",
+      "height": "120.00",
+      "location": "[-3.612,14.912,2.000]",
+      "vector": "[0.0,-1.0]",
+      "metadata": "TH-M5-6-33"
+    },
+    "TH-M5-7-20": {
+      "resource": "/SSP-IS-FAIR-2026-M5/TH-M5-7-20.jpg",
+      "resource_type": "image",
+      "width": "84.84",
+      "height": "120.00",
+      "location": "[3.584,-14.926,2.000]",
+      "vector": "[0.0,1.0]",
+      "metadata": "TH-M5-7-20"
+    },
+    "TH-M5-9-32": {
+      "resource": "/SSP-IS-FAIR-2026-M5/TH-M5-9-32.jpg",
+      "resource_type": "image",
+      "width": "98.18",
+      "height": "120.00",
+      "location": "[-12.486,-14.926,2.000]",
+      "vector": "[0.0,1.0]",
+      "metadata": "TH-M5-9-32"
+    },
+    "SSP-IS-FAIR-2026-M5": {
+      "resource": "SSP-IS-FAIR-2026-M5.glb",
+      "resource_type": "door"
+    }
+  },
+  "Technical": {
+    "ambientLight": 0.5,
+    "pointLight": 50,
+    "style": "classic",
+    "show_plaques": true,
+    "show_frames": true,
+    "frame_color": "#f9f9f9",
+    "skip_hub": false,
+    "title": "SSP-Independent-Study-Virtual-Exhibition",
+    "music": "music.mp3"
+  }
+}
